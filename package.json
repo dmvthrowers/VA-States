@@ -19,13 +19,13 @@
     "archive:verify": "node --env-file-if-exists=.env.local --import tsx scripts/archive-verify.ts"
   },
   "dependencies": {
-    "@sentry/nextjs": "^11.20.0",
-    "@supabase/supabase-js": "^2.119.2",
+    "@sentry/nextjs": "^11.23.0",
+    "@supabase/supabase-js": "^2.120.0",
     "@upstash/qstash": "^2.13.0",
-    "@upstash/ratelimit": "^2.2.3",
+    "@upstash/ratelimit": "^2.2.4",
     "@vercel/analytics": "^2.0.1",
     "@vercel/kv": "^3.0.0",
-    "next": "^16.4.6",
+    "next": "^16.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.92.0",
